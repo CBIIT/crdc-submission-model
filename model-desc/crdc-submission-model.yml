@@ -1,13 +1,13 @@
 Handle: SDM
-Version: 0.0.4
+Version: 0.0.5
 Nodes:
   biospecimen:
     Tags:
       Category: Biospecimen
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - acquisition_method_other_specify
     - age_in_days_at_sectioning
@@ -46,18 +46,18 @@ Nodes:
     - tumor_type
   case:
     Tags:
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props: null
   demographics:
     Tags:
       Category: Subject
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - age_90_or_over
     - birth_year
@@ -67,10 +67,10 @@ Nodes:
   diagnosis:
     Tags:
       Category: Visit
-      nodereq: false
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: false
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - age_in_days_at_diagnosis
     - age_in_days_last_known_disease_status
@@ -89,10 +89,10 @@ Nodes:
   exposure:
     Tags:
       Category: Visit
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - alc_history_indicator
     - env_exposure
@@ -102,44 +102,42 @@ Nodes:
     - years_smoked
   family_history:
     Tags:
-      nodereq: false
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: false
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props: null
   followup:
     Tags:
-      nodereq: false
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: false
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props: null
   imaging:
     Tags:
-      nodereq: false
-      assignment: core
-      template: 'Yes'
-      class: primary
-    Props: null
-  na:
+      NodeReq: false
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props: null
   occurrence:
     Tags:
       Category: Visit
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - age_in_days_last_known_survival_status
     - occurrence_type
   participant:
     Tags:
       Category: Subject
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - dbgap_subject_id
     - ncbi_tax_id
@@ -147,10 +145,10 @@ Nodes:
   personnel:
     Tags:
       Category: Administrative
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - pers_degree_suffix
     - pers_email
@@ -165,10 +163,10 @@ Nodes:
   program:
     Tags:
       Category: Administrative
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - prg_external_url
     - prg_full_description
@@ -178,10 +176,10 @@ Nodes:
   publication:
     Tags:
       Category: Study
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - DOI_or_Pub_ID
     - DOI_relationship_type
@@ -196,10 +194,10 @@ Nodes:
   study:
     Tags:
       Category: Administrative
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - adult_or_pediatric_ya_study
     - biospecimen_collection
@@ -223,10 +221,10 @@ Nodes:
   treatment:
     Tags:
       Category: Visit
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - age_in_days_treatment_end
     - age_in_days_treatment_start
@@ -242,10 +240,10 @@ Nodes:
   vitals:
     Tags:
       Category: Visit
-      nodereq: true
-      assignment: core
-      template: 'Yes'
-      class: primary
+      NodeReq: true
+      Assignment: core
+      Template: 'Yes'
+      Class: primary
     Props:
     - ECOG_performance_assessment
     - Karnofsky_performance_status
